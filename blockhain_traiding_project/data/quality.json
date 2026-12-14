@@ -1,0 +1,11 @@
+{
+  "hourly_rows": 8784,
+  "funding_events": 1098,
+  "processed_sha256": "1b7498dc442f7f0b34a23e9dc94950fd5e78296e4782aaf322a472fc794c6278",
+  "missing_prices": 0,
+  "negative_funding_events": 92,
+  "max_lending_rate_age_hours": 39.980514166666666,
+  "start": "2024-01-01 00:00:00+00:00",
+  "end": "2024-12-31 23:00:00+00:00",
+  "funding_timestamp_policy": "nearest hour, verified deviation <= 5 seconds"
+}

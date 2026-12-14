@@ -1,0 +1,13 @@
+{
+  "initial_balance": 10000.0,
+  "target_alpha": 0.4,
+  "band_half_widths": [0.1, 0.15, 0.2],
+  "spot_fee": 0.001,
+  "perp_fee": 0.0005,
+  "slippage": 0.0005,
+  "gas_per_operation": 2.0,
+  "maintenance_margin_rate": 0.02,
+  "train_start": "2024-01-01",
+  "split": "2024-07-01",
+  "test_end": "2024-12-31T23:00:00Z"
+}

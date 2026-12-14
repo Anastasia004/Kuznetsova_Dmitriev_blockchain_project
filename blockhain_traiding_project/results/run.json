@@ -1,0 +1,22 @@
+{
+  "fractal_version": "1.4.0",
+  "python_version": "3.12.6",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "selected_half_width": 0.2,
+  "params": {
+    "capital": 10000.0,
+    "alpha": 0.4,
+    "half_width": 0.2,
+    "spot_cost": 0.0015,
+    "perp_cost": 0.001,
+    "gas": 2.0,
+    "maintenance": 0.02
+  },
+  "calibration_objective": "max training net PnL subject to no liquidation and max drawdown <= 5%; tie: narrower band",
+  "train_rows": 4368,
+  "test_rows": 4416,
+  "train_start": "2024-01-01 00:00:00+00:00",
+  "train_end": "2024-06-30 23:00:00+00:00",
+  "test_start": "2024-07-01 00:00:00+00:00",
+  "test_end": "2024-12-31 23:00:00+00:00"
+}

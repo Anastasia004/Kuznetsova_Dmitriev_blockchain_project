@@ -1,0 +1,264 @@
+{
+  "sources": [
+    {
+      "file": "spot_2024-01.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-01.zip",
+      "sha256": "cf873a185bd5b24b8e00034e49583fcb49928e0c3a45c6fc27a632a683655417",
+      "downloaded_at_utc": "2026-12-10T18:51:39.089127+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-01.zip",
+      "sha256": "759f86a22dadb455c87a3f90f6a9134c73d24a55a7596f0b96e193b5d45cdb49",
+      "downloaded_at_utc": "2026-12-10T18:51:39.221117+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-01.zip",
+      "sha256": "3e0d30870672aa8f0f937881056e3cfd55913ae5c780cd50b33f2763aa0ba58e",
+      "downloaded_at_utc": "2026-12-10T18:51:39.546358+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-02.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip",
+      "sha256": "b83aa7319ef1d4baa7b923c0fe802b88dfaf241c7456af295f1f656a24379b33",
+      "downloaded_at_utc": "2026-12-10T18:51:39.950456+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip",
+      "sha256": "edb8b7e0174e386accbdf09a022192ddadf3cc0cb874fc079ff38bf808b3be88",
+      "downloaded_at_utc": "2026-12-10T18:51:39.103549+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-02.zip",
+      "sha256": "daf1e4901e3d6436d82ad60f90d007eb5300be8047cfef121007203a7212cde6",
+      "downloaded_at_utc": "2026-12-10T18:51:39.236211+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-03.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-03.zip",
+      "sha256": "b0851daf609d6ab82fdf8f1d1c4fbd974bc1b4e6530a832067516ac1c2be63a6",
+      "downloaded_at_utc": "2026-12-10T18:51:40.840789+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-03.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-03.zip",
+      "sha256": "dd72fa2fa1cafeef6f0b4f937b8388ef7f88b84e95ca13e15ce9d4ea3fcec86c",
+      "downloaded_at_utc": "2026-12-10T18:51:40.150356+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-03.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-03.zip",
+      "sha256": "711dcaf2a341aedfd06447b4117b540f60adb0784c5e64a313c718e4cf092bc3",
+      "downloaded_at_utc": "2026-12-10T18:51:40.276157+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-04.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-04.zip",
+      "sha256": "e266707ad2ea3cd4680bf1ac5025f0c1bfeb38e703374a91f8dc193d1ec8d48f",
+      "downloaded_at_utc": "2026-12-10T18:51:40.959399+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-04.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-04.zip",
+      "sha256": "98d2e92206505233959a467018ff1d094f234ee875a4ef3306c86f3a81bba793",
+      "downloaded_at_utc": "2026-12-10T18:51:40.885166+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-04.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-04.zip",
+      "sha256": "6d220b8e2815362a11d294d35dbca28568370d8295351937eceec10f2b359b85",
+      "downloaded_at_utc": "2026-12-10T18:51:40.844958+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-05.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-05.zip",
+      "sha256": "077c71eec71a8ecf2edb6e3a3927b600b8f358fd37066ce120c19fb5302a9ab8",
+      "downloaded_at_utc": "2026-12-10T18:51:41.361448+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-05.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-05.zip",
+      "sha256": "4cd99fc326ea26513e995e09018a6303ca51581503dd01b7c79188f8fea100fe",
+      "downloaded_at_utc": "2026-12-10T18:51:42.271313+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-05.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-05.zip",
+      "sha256": "aef8c5fdce1493fd570b5829a72f2f17c7e459483390f25544d16c2a30be592e",
+      "downloaded_at_utc": "2026-12-10T18:51:42.758381+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-06.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-06.zip",
+      "sha256": "2e1f968fa34b9feabfb19cc6eec47a146e20d64a706f4b17d0babf4d2f475c39",
+      "downloaded_at_utc": "2026-12-10T18:51:42.520956+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-06.zip",
+      "sha256": "f725086a0492f3a8be3234413fc6902d8191a4ed074c5a15d4bf0e53d8f37efb",
+      "downloaded_at_utc": "2026-12-10T18:51:44.266537+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-06.zip",
+      "sha256": "43fc4473820d1fb4fe340d1b1951a87555f6841aa352e684fa95d6adffce04c6",
+      "downloaded_at_utc": "2026-12-10T18:51:41.958266+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-07.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-07.zip",
+      "sha256": "41fd58a70ae40bebb74682555cc5054709f8dde0f5c8193ae2103dac95274e5f",
+      "downloaded_at_utc": "2026-12-10T18:51:42.930674+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-07.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-07.zip",
+      "sha256": "1841595033d00f777e1fa1229a30d121e8953deee29c1150d9ae7f0c650604f3",
+      "downloaded_at_utc": "2026-12-10T18:51:42.984342+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-07.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-07.zip",
+      "sha256": "acab0593c1452660ce74a6c239fb215c1192b0a9c6e8c1689e6495de40a0174b",
+      "downloaded_at_utc": "2026-12-10T18:51:43.782692+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-08.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-08.zip",
+      "sha256": "88521a975ee7bfdd21f891d81f4243a01b90b977cf525d11747e27c66e3bad60",
+      "downloaded_at_utc": "2026-12-10T18:51:44.567426+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-08.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-08.zip",
+      "sha256": "445f615d788151be98e4d021ba11ebb29ebc26ae2fe2ae6aeedc3e1ac0c7afab",
+      "downloaded_at_utc": "2026-12-10T18:51:43.813851+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-08.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-08.zip",
+      "sha256": "7003d29a43dd5f9357f838da8766834954939e22c1d80af682d9f33984f67b71",
+      "downloaded_at_utc": "2026-12-10T18:51:45.354249+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-09.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-09.zip",
+      "sha256": "123f402c6dbf19b9b72b4af7ad4d5325c73ba4833148cc398b803d7a34ac5c5f",
+      "downloaded_at_utc": "2026-12-10T18:51:44.671833+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-09.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-09.zip",
+      "sha256": "cea573092cc212d76601450db3abe4dda8a801ae8cb770df771352ff4779e2af",
+      "downloaded_at_utc": "2026-12-10T18:51:45.991345+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-09.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-09.zip",
+      "sha256": "6ef23b02392b481ef9c3855434bf3644289fb6e228b4f7d9a0dfc6d3cdff1116",
+      "downloaded_at_utc": "2026-12-10T18:51:44.935016+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-10.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-10.zip",
+      "sha256": "393b18ad2634f0cd3b2fd54321c8286ea143419cf3129b4cc44e089681912b03",
+      "downloaded_at_utc": "2026-12-10T18:51:45.739808+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-10.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-10.zip",
+      "sha256": "d9e8037e4548658b9e6827e92d358188c645de1f52c9f74287c9e711a71a201e",
+      "downloaded_at_utc": "2026-12-10T18:51:45.644227+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-10.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-10.zip",
+      "sha256": "26db65ac8020d80ece35df79c254c5f7e24427529bcceeb2972748c4fe2d2707",
+      "downloaded_at_utc": "2026-12-10T18:51:46.246286+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-11.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-11.zip",
+      "sha256": "7a51fe8811c754ff43a2be0ba10e53a6d4218521e27ac765fbc9a1ca0fc15bac",
+      "downloaded_at_utc": "2026-12-10T18:51:46.264538+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-11.zip",
+      "sha256": "528ecd74cc4a5eeaf9cce05a93c80a4c54f988270d0e9ef0b67d6f0e2e005c0d",
+      "downloaded_at_utc": "2026-12-10T18:51:46.399330+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-11.zip",
+      "sha256": "e1b19cccfe2cdcba48b022790789b7b01edd86c075f39bc152e44c267d43bd51",
+      "downloaded_at_utc": "2026-12-10T18:51:46.617836+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "spot_2024-12.zip",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-12.zip",
+      "sha256": "dfec812f73a84257b195cbdaed34d020fa77e845625c061c13bd6a60e7ef9372",
+      "downloaded_at_utc": "2026-12-10T18:51:46.901742+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "mark_2024-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-12.zip",
+      "sha256": "8ad10135afb8ace28b881ac893c1ae2ee2b9ba3c6ca2b613d057b0608909de01",
+      "downloaded_at_utc": "2026-12-10T18:51:47.022020+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "funding_2024-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-12.zip",
+      "sha256": "069409f525ebf6370ee1c7defe475167de4b97284c5ac8e68768652968cd3dc9",
+      "downloaded_at_utc": "2026-12-10T18:51:47.146042+00:00",
+      "binance_checksum_verified": true
+    },
+    {
+      "file": "aave_usdc.json",
+      "url": "https://yields.llama.fi/chart/aa70268e-4b52-42bf-a116-608b370f9501",
+      "sha256": "1009db8cfa48f35eee0781020808b2ce2cca84d3cf6899d354a899ab77b47385",
+      "downloaded_at_utc": "2026-12-10T18:51:46.527722+00:00",
+      "binance_checksum_verified": false
+    }
+  ],
+  "aave_pool": "aa70268e-4b52-42bf-a116-608b370f9501"
+}

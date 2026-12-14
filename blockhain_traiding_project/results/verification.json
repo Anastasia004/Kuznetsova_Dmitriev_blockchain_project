@@ -1,0 +1,18 @@
+{
+  "environment": {
+    "python": "3.12.6",
+    "fractal-defi": "1.4.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "pipeline_command": ".venv\\Scripts\\python.exe run_project.py --prepare",
+  "pipeline_exit_code": 0,
+  "pytest_command": ".venv\\Scripts\\python.exe -m pytest -q",
+  "pytest_passed": 10,
+  "pip_check": "No broken requirements found.",
+  "notebook_code_cells_executed": 6,
+  "pdf_content_pages": 5,
+  "pdf_sha256": "9174a59c0690347db9bb4a736155031915a42ebc30532dece45f16ff00ddcd6e",
+  "source_checksums_verified": 37,
+  "parent_contains_only_original_pdfs_and_project": true
+}
