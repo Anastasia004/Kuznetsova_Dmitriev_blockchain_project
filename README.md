@@ -1,2 +1,2 @@
 # Kuznetsova_Dmitriev_blockchain_project
-Забыла во время прикрепить сюда :(
+Забыла вовремя прикрепить сюда :(
